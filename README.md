@@ -1,6 +1,7 @@
 # EX.No.2.1  CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
 ## Date:12-10-2026
-
+## Name: Jagadeep K
+## Register No:26015584
 ## AIM
 To draw the orthographic projections (namely the Front View,
 Top View, and Right/Left Side View) of the given 3D pictorial object (a
